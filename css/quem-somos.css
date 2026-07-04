@@ -1,0 +1,158 @@
+.secao-topo-quem-somos {
+  padding: 80px 0;
+}
+
+.cartao-historia {
+  margin-top: 48px;
+}
+
+.historia-conteudo {
+  display: flex;
+  gap: 48px;
+  align-items: flex-start;
+}
+
+.historia-texto {
+  flex: 1.4;
+}
+
+.historia-texto h2 {
+  color: var(--cor-azul-claro);
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+}
+
+.historia-texto p {
+  color: var(--cor-texto-cinza-claro);
+  margin-bottom: 16px;
+}
+
+.historia-estatisticas {
+  flex: 1;
+  background-color: var(--cor-fundo-cartao-claro);
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.item-estatistica-historia {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.item-estatistica-historia .icone-caixa {
+  margin-bottom: 0;
+}
+
+/* ===== Valores ===== */
+.secao-valores {
+  padding: 20px 0 80px;
+}
+
+.grade-valores {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.cartao-valor h3 {
+  color: var(--cor-texto-branco);
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+}
+
+.cartao-valor p {
+  color: var(--cor-texto-cinza);
+  font-size: 0.9rem;
+}
+
+/* ===== Trajetória ===== */
+.secao-trajetoria {
+  padding-bottom: 40px;
+}
+
+.cartao-trajetoria {
+  padding: 40px;
+}
+
+.linha-tempo {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 40px;
+}
+
+.item-linha-tempo {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.ano-linha-tempo {
+  width: 100px;
+  flex-shrink: 0;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--cor-azul-claro);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.descricao-linha-tempo {
+  flex: 1;
+  background-color: var(--cor-fundo-cartao-claro);
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  padding: 16px 20px;
+  color: var(--cor-texto-cinza-claro);
+}
+
+/* ===== Compromisso ===== */
+.secao-compromisso {
+  padding-bottom: 80px;
+}
+
+.cartao-compromisso {
+  background: linear-gradient(135deg, #0f2b4a 0%, #0a1830 100%);
+  text-align: center;
+  padding: 48px;
+}
+
+.icone-coracao {
+  font-size: 2.5rem;
+  margin-bottom: 16px;
+}
+
+.cartao-compromisso h2 {
+  color: var(--cor-texto-branco);
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+}
+
+.cartao-compromisso p {
+  color: var(--cor-texto-cinza-claro);
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* ===== Responsivo ===== */
+@media (max-width: 900px) {
+  .historia-conteudo {
+    flex-direction: column;
+  }
+
+  .grade-valores {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .item-linha-tempo {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}

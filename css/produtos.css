@@ -1,0 +1,120 @@
+.secao-produtos {
+  padding: 80px 0;
+}
+
+.filtros-produtos {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 40px 0 48px;
+}
+
+.botao-filtro {
+  background-color: var(--cor-fundo-cartao-claro);
+  color: var(--cor-texto-cinza-claro);
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  padding: 12px 22px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.botao-filtro.ativo {
+  background-color: var(--cor-azul-primario);
+  color: var(--cor-texto-branco);
+  border-color: var(--cor-azul-primario);
+}
+
+.grade-produtos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.icone-produto {
+  font-size: 2rem;
+  margin-bottom: 16px;
+}
+
+.categoria-produto {
+  color: var(--cor-azul-claro);
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+}
+
+.categoria-produto-topo {
+  margin-bottom: 8px;
+}
+
+.cartao-produto h3 {
+  color: var(--cor-texto-branco);
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.descricao-produto {
+  color: var(--cor-texto-cinza);
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+}
+
+.avaliacao-produto {
+  color: var(--cor-amarelo);
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+}
+
+.preco-produto {
+  color: var(--cor-azul-claro);
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+/* ===== Banner CTA ===== */
+.banner-cta {
+  background: linear-gradient(135deg, #0f6a8a 0%, #123a5e 100%);
+  border-radius: 12px;
+  padding: 32px 40px;
+  margin-top: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.banner-cta-conteudo {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.banner-cta-conteudo .icone-caixa {
+  background-color: rgba(255, 255, 255, 0.15);
+  margin-bottom: 0;
+}
+
+.banner-cta-conteudo h3 {
+  color: var(--cor-texto-branco);
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+}
+
+.banner-cta-conteudo p {
+  color: var(--cor-texto-cinza-claro);
+  font-size: 0.9rem;
+}
+
+/* ===== Responsivo ===== */
+@media (max-width: 900px) {
+  .grade-produtos {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .banner-cta {
+    flex-direction: column;
+    text-align: center;
+  }
+}

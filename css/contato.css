@@ -1,0 +1,116 @@
+.secao-contato {
+  padding: 80px 0;
+}
+
+.grade-info-contato {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin: 40px 0 48px;
+  text-align: center;
+}
+
+.cartao-info-contato {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cartao-info-contato .icone-caixa {
+  margin: 0 auto 16px;
+}
+
+.cartao-info-contato h3 {
+  color: var(--cor-texto-branco);
+  margin-bottom: 10px;
+}
+
+.cartao-info-contato p {
+  color: var(--cor-texto-cinza);
+  font-size: 0.9rem;
+}
+
+.grade-contato-principal {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 24px;
+}
+
+.cartao-formulario-contato h2,
+.cartao-horario h2 {
+  color: var(--cor-azul-claro);
+  font-size: 1.4rem;
+  margin-bottom: 24px;
+}
+
+.coluna-lateral-contato {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.item-horario {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.item-horario:last-child {
+  margin-bottom: 0;
+}
+
+.dia-horario {
+  color: var(--cor-texto-branco);
+  font-weight: 600;
+}
+
+.item-horario p:last-child {
+  color: var(--cor-texto-cinza);
+  font-size: 0.9rem;
+}
+
+.cartao-suporte-emergencial {
+  background: linear-gradient(135deg, #0f2b4a 0%, #0a1830 100%);
+}
+
+.cartao-suporte-emergencial h3 {
+  color: var(--cor-texto-branco);
+  margin-bottom: 12px;
+}
+
+.cartao-suporte-emergencial p {
+  color: var(--cor-texto-cinza-claro);
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+.caixa-linha-emergencia {
+  background-color: rgba(10, 14, 26, 0.5);
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  padding: 16px 20px;
+}
+
+.rotulo-emergencia {
+  color: var(--cor-texto-cinza-claro);
+  font-size: 0.85rem;
+  margin-bottom: 6px;
+}
+
+.numero-emergencia {
+  color: var(--cor-azul-claro);
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+/* ===== Responsivo ===== */
+@media (max-width: 900px) {
+  .grade-info-contato {
+    grid-template-columns: 1fr;
+  }
+
+  .grade-contato-principal {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrinho de Pedidos - CyberShield</title>
+  <link rel="stylesheet" href="../css/geral.css">
+  <link rel="stylesheet" href="../css/carrinho.css">
+</head>
+<body>
+
+  <header class="cabecalho">
+    <div class="cabecalho-conteudo">
+      <a href="index.html" class="logo">
+        <svg class="logo-icone" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2L4 5V11C4 16 7 20 12 22C17 20 20 16 20 11V5L12 2Z" fill="#2196f3"/>
+          <path d="M8.5 12L11 14.5L16 9" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        CyberShield
+      </a>
+      <nav class="menu-navegacao">
+        <ul class="lista-menu">
+          <li><a href="index.html" class="link-menu">Início</a></li>
+          <li><a href="quem-somos.html" class="link-menu">Quem Somos</a></li>
+          <li><a href="produtos.html" class="link-menu">Produtos</a></li>
+          <li><a href="contato.html" class="link-menu">Contato</a></li>
+          <li><a href="cadastro.html" class="link-menu">Cadastro</a></li>
+        </ul>
+      </nav>
+      <div class="acoes-cabecalho">
+        <a href="busca.html">🔍</a>
+        <a href="carrinho.html">🛒</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="secao-carrinho">
+    <div class="container grade-carrinho">
+
+      <div class="lista-itens-carrinho">
+
+        <div class="cartao item-carrinho">
+          <button class="botao-remover">🗑️</button>
+          <div class="imagem-item-carrinho">🛡️</div>
+          <div class="info-item-carrinho">
+            <h3>Firewall Empresarial Pro</h3>
+            <p class="preco-item-carrinho">R$ 2.499</p>
+            <div class="seletor-quantidade">
+              <button class="botao-quantidade">-</button>
+              <span>2</span>
+              <button class="botao-quantidade">+</button>
+            </div>
+          </div>
+          <div class="subtotal-item">
+            <p class="rotulo-subtotal">Subtotal</p>
+            <p class="valor-subtotal">R$ 4.998</p>
+          </div>
+        </div>
+
+        <div class="cartao item-carrinho">
+          <button class="botao-remover">🗑️</button>
+          <div class="imagem-item-carrinho">🦠</div>
+          <div class="info-item-carrinho">
+            <h3>Antivírus Premium 2026</h3>
+            <p class="preco-item-carrinho">R$ 899</p>
+            <div class="seletor-quantidade">
+              <button class="botao-quantidade">-</button>
+              <span>5</span>
+              <button class="botao-quantidade">+</button>
+            </div>
+          </div>
+          <div class="subtotal-item">
+            <p class="rotulo-subtotal">Subtotal</p>
+            <p class="valor-subtotal">R$ 4.495</p>
+          </div>
+        </div>
+
+        <div class="cartao item-carrinho">
+          <button class="botao-remover">🗑️</button>
+          <div class="imagem-item-carrinho">🔐</div>
+          <div class="info-item-carrinho">
+            <h3>VPN Corporate Elite</h3>
+            <p class="preco-item-carrinho">R$ 1.499</p>
+            <div class="seletor-quantidade">
+              <button class="botao-quantidade">-</button>
+              <span>3</span>
+              <button class="botao-quantidade">+</button>
+            </div>
+          </div>
+          <div class="subtotal-item">
+            <p class="rotulo-subtotal">Subtotal</p>
+            <p class="valor-subtotal">R$ 4.497</p>
+          </div>
+        </div>
+
+        <div class="cartao cartao-entrega">
+          <h3>📦 Informações de Entrega</h3>
+          <p>As licenças de software serão entregues por email imediatamente após a confirmação do pagamento. Você receberá todas as instruções de instalação e ativação.</p>
+        </div>
+      </div>
+
+      <aside class="cartao resumo-pedido">
+        <h2>Resumo do Pedido</h2>
+
+        <div class="linha-resumo">
+          <span>Subtotal (3 itens)</span>
+          <span>R$ 13.990</span>
+        </div>
+        <div class="linha-resumo">
+          <span>Impostos (15%)</span>
+          <span>R$ 2.098,50</span>
+        </div>
+        <div class="linha-resumo">
+          <span>Frete</span>
+          <span class="texto-gratis">Grátis</span>
+        </div>
+
+        <hr class="divisor">
+
+        <div class="linha-resumo total-resumo">
+          <span>Total</span>
+          <span>R$ 16.088,50</span>
+        </div>
+
+        <button class="botao botao-primario botao-bloco">💳 Finalizar Compra →</button>
+        <a href="produtos.html" class="link-continuar-comprando">Continuar Comprando</a>
+
+        <hr class="divisor">
+
+        <h3 class="titulo-lateral">Formas de Pagamento</h3>
+        <ul class="lista-pagamento">
+          <li>✓ Cartão de Crédito (até 12x)</li>
+          <li>✓ Boleto Bancário</li>
+          <li>✓ PIX (5% desconto)</li>
+          <li>✓ Transferência Bancária</li>
+        </ul>
+
+        <hr class="divisor">
+
+        <h3 class="titulo-lateral">Segurança Garantida</h3>
+        <div class="caixa-seguranca">
+          <span class="icone-caixa">🛡️</span>
+          <span>Ambiente 100% seguro</span>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <footer class="rodape">
+    <div class="rodape-conteudo">
+      <div class="rodape-coluna rodape-sobre">
+        <a href="index.html" class="logo">
+          <svg class="logo-icone" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L4 5V11C4 16 7 20 12 22C17 20 20 16 20 11V5L12 2Z" fill="#2196f3"/>
+            <path d="M8.5 12L11 14.5L16 9" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          CyberShield
+        </a>
+        <p>Protegendo sua empresa com as melhores soluções de cibersegurança do mercado.</p>
+      </div>
+
+      <div class="rodape-coluna">
+        <h3 class="rodape-titulo">Links Rápidos</h3>
+        <ul>
+          <li><a href="produtos.html">Produtos</a></li>
+          <li><a href="quem-somos.html">Quem Somos</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+
+      <div class="rodape-coluna">
+        <h3 class="rodape-titulo">Produtos</h3>
+        <ul>
+          <li><a href="produto.html">Firewall Empresarial</a></li>
+          <li><a href="produto.html">Antivírus Premium</a></li>
+          <li><a href="produto.html">VPN Corporativa</a></li>
+          <li><a href="produto.html">Auditoria de Segurança</a></li>
+        </ul>
+      </div>
+
+      <div class="rodape-coluna">
+        <h3 class="rodape-titulo">Contato</h3>
+        <ul>
+          <li>contato@cybershield.com</li>
+          <li>(11) 9999-9999</li>
+          <li>São Paulo, SP</li>
+        </ul>
+      </div>
+    </div>
+    <div class="rodape-base">
+      <p>&copy; 2026 CyberShield. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

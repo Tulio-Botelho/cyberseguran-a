@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro - CyberShield</title>
+  <link rel="stylesheet" href="../css/geral.css">
+  <link rel="stylesheet" href="../css/cadastro.css">
+</head>
+<body>
+
+  <header class="cabecalho">
+    <div class="cabecalho-conteudo">
+      <a href="index.html" class="logo">
+        <svg class="logo-icone" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2L4 5V11C4 16 7 20 12 22C17 20 20 16 20 11V5L12 2Z" fill="#2196f3"/>
+          <path d="M8.5 12L11 14.5L16 9" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        CyberShield
+      </a>
+      <nav class="menu-navegacao">
+        <ul class="lista-menu">
+          <li><a href="index.html" class="link-menu">Início</a></li>
+          <li><a href="quem-somos.html" class="link-menu">Quem Somos</a></li>
+          <li><a href="produtos.html" class="link-menu">Produtos</a></li>
+          <li><a href="contato.html" class="link-menu">Contato</a></li>
+          <li><a href="cadastro.html" class="link-menu ativo">Cadastro</a></li>
+        </ul>
+      </nav>
+      <div class="acoes-cabecalho">
+        <a href="busca.html">🔍</a>
+        <a href="carrinho.html">🛒</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="secao-cadastro">
+    <div class="container container-estreito">
+      <h1 class="titulo-secao cor-azul">Criar Conta</h1>
+      <p class="subtitulo-secao">Cadastre-se para acessar nossas soluções de cibersegurança</p>
+
+      <div class="cartao cartao-cadastro">
+        <form>
+          <h2 class="titulo-secao-formulario">👤 Informações Pessoais</h2>
+
+          <div class="campo-formulario">
+            <label class="rotulo" for="nome-completo">Nome Completo *</label>
+            <input class="entrada" type="text" id="nome-completo" placeholder="Seu nome completo">
+          </div>
+
+          <div class="linha-formulario">
+            <div class="campo-formulario">
+              <label class="rotulo" for="email-cadastro">Email *</label>
+              <input class="entrada" type="email" id="email-cadastro" placeholder="✉️ seu@email.com">
+            </div>
+            <div class="campo-formulario">
+              <label class="rotulo" for="telefone-cadastro">Telefone *</label>
+              <input class="entrada" type="tel" id="telefone-cadastro" placeholder="📞 (11) 99999-9999">
+            </div>
+          </div>
+
+          <div class="linha-formulario">
+            <div class="campo-formulario">
+              <label class="rotulo" for="senha">Senha *</label>
+              <input class="entrada" type="password" id="senha" placeholder="🔒 Mínimo 8 caracteres">
+            </div>
+            <div class="campo-formulario">
+              <label class="rotulo" for="confirmar-senha">Confirmar Senha *</label>
+              <input class="entrada" type="password" id="confirmar-senha" placeholder="🔒 Digite a senha novamente">
+            </div>
+          </div>
+
+          <hr class="divisor">
+
+          <h2 class="titulo-secao-formulario">🏢 Informações Profissionais</h2>
+
+          <div class="linha-formulario">
+            <div class="campo-formulario">
+              <label class="rotulo" for="empresa">Empresa *</label>
+              <input class="entrada" type="text" id="empresa" placeholder="Nome da empresa">
+            </div>
+            <div class="campo-formulario">
+              <label class="rotulo" for="cargo">Cargo *</label>
+              <select class="selecao" id="cargo">
+                <option>Selecione seu cargo</option>
+                <option>Diretor</option>
+                <option>Gerente de TI</option>
+                <option>Analista de Segurança</option>
+                <option>Outro</option>
+              </select>
+            </div>
+          </div>
+
+          <hr class="divisor">
+
+          <h2 class="titulo-secao-formulario">📍 Endereço</h2>
+
+          <div class="campo-formulario">
+            <label class="rotulo" for="endereco">Endereço</label>
+            <input class="entrada" type="text" id="endereco" placeholder="Rua, número, complemento">
+          </div>
+
+          <div class="linha-formulario">
+            <div class="campo-formulario">
+              <label class="rotulo" for="cidade">Cidade</label>
+              <input class="entrada" type="text" id="cidade" placeholder="Cidade">
+            </div>
+            <div class="campo-formulario">
+              <label class="rotulo" for="estado">Estado</label>
+              <select class="selecao" id="estado">
+                <option>Selecione</option>
+                <option>SP</option>
+                <option>RJ</option>
+                <option>MG</option>
+                <option>Outro</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="campo-formulario">
+            <label class="rotulo" for="cep">CEP</label>
+            <input class="entrada" type="text" id="cep" placeholder="00000-000">
+          </div>
+
+          <hr class="divisor">
+
+          <div class="grupo-checkbox">
+            <input type="checkbox" id="termos">
+            <label for="termos">Eu concordo com os <a href="#">Termos de Uso</a> e <a href="#">Política de Privacidade</a> *</label>
+          </div>
+
+          <div class="grupo-checkbox">
+            <input type="checkbox" id="novidades">
+            <label for="novidades">Desejo receber novidades e ofertas especiais por email</label>
+          </div>
+
+          <button type="submit" class="botao botao-primario botao-bloco">✓ Criar Minha Conta</button>
+
+          <p class="texto-login">Já tem uma conta? <a href="#">Fazer Login</a></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="rodape">
+    <div class="rodape-conteudo">
+      <div class="rodape-coluna rodape-sobre">
+        <a href="index.html" class="logo">
+          <svg class="logo-icone" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L4 5V11C4 16 7 20 12 22C17 20 20 16 20 11V5L12 2Z" fill="#2196f3"/>
+            <path d="M8.5 12L11 14.5L16 9" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          CyberShield
+        </a>
+        <p>Protegendo sua empresa com as melhores soluções de cibersegurança do mercado.</p>
+      </div>
+
+      <div class="rodape-coluna">
+        <h3 class="rodape-titulo">Links Rápidos</h3>
+        <ul>
+          <li><a href="produtos.html">Produtos</a></li>
+          <li><a href="quem-somos.html">Quem Somos</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+
+      <div class="rodape-coluna">
+        <h3 class="rodape-titulo">Produtos</h3>
+        <ul>
+          <li><a href="produto.html">Firewall Empresarial</a></li>
+          <li><a href="produto.html">Antivírus Premium</a></li>
+          <li><a href="produto.html">VPN Corporativa</a></li>
+          <li><a href="produto.html">Auditoria de Segurança</a></li>
+        </ul>
+      </div>
+
+      <div class="rodape-coluna">
+        <h3 class="rodape-titulo">Contato</h3>
+        <ul>
+          <li>contato@cybershield.com</li>
+          <li>(11) 9999-9999</li>
+          <li>São Paulo, SP</li>
+        </ul>
+      </div>
+    </div>
+    <div class="rodape-base">
+      <p>&copy; 2026 CyberShield. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

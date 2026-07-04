@@ -1,0 +1,36 @@
+.secao-cadastro {
+  padding: 80px 0;
+}
+
+.container-estreito {
+  max-width: 900px;
+}
+
+.cartao-cadastro {
+  margin-top: 40px;
+  padding: 40px;
+}
+
+.titulo-secao-formulario {
+  color: var(--cor-azul-claro);
+  font-size: 1.15rem;
+  margin-bottom: 20px;
+}
+
+.divisor {
+  border: none;
+  border-top: 1px solid var(--cor-borda);
+  margin: 32px 0;
+}
+
+.texto-login {
+  text-align: center;
+  color: var(--cor-texto-cinza);
+  margin-top: 20px;
+  font-size: 0.9rem;
+}
+
+.texto-login a {
+  color: var(--cor-azul-claro);
+  font-weight: 600;
+}
